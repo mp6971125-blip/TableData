@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h2>User Management</h2>
+
+        <div class="header-buttons">
+            <button><i class="fa-solid fa-file-excel"></i> Export to Excel</button>
+            <button><i class="fa-solid fa-plus"></i> Add New User</button>
+            <button><i class="fa-solid fa-search"></i> SEARCH USER</button>
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Name</th>
+                    <th>Date Created</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td class="user">
+                        <img src="https://i.pravatar.cc/40?img=12">
+                      MANTHAN PATEL
+                    </td>
+                    <td>04/10/2013</td>
+                    <td>Admin</td>
+                    <td><span class="active">●</span> Active</td>
+                    <td class="actions">
+                        <i class="fa-solid fa-gear settings"></i>
+                        <i class="fa-solid fa-circle-xmark delete"></i>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td class="user">
+                        <img src="https://i.pravatar.cc/40?img=47">
+                        MEET PATEL
+                    </td>
+                    <td>05/08/2014</td>
+                    <td>Publisher</td>
+                    <td><span class="active">●</span> Active</td>
+                    <td class="actions">
+                        <i class="fa-solid fa-gear settings"></i>
+                        <i class="fa-solid fa-circle-xmark delete"></i>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td class="user">
+                        <img src="https://i.pravatar.cc/40?img=11">
+                        HARSH PATEL
+                    </td>
+                    <td>11/05/2015</td>
+                    <td>Publisher</td>
+                    <td><span class="suspended">●</span> Suspended</td>
+                    <td class="actions">
+                        <i class="fa-solid fa-gear settings"></i>
+                        <i class="fa-solid fa-circle-xmark delete"></i>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td class="user">
+                        <img src="https://i.pravatar.cc/40?img=44">
+                        HARDIK PATEL
+                    </td>
+                    <td>06/09/2016</td>
+                    <td>Reviewer</td>
+                    <td><span class="active">●</span> Active</td>
+                    <td class="actions">
+                        <i class="fa-solid fa-gear settings"></i>
+                        <i class="fa-solid fa-circle-xmark delete"></i>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td class="user">
+                        <img src="https://i.pravatar.cc/40?img=13">
+                        KAVY PATEL
+                    </td>
+                    <td>12/08/2017</td>
+                    <td>Moderator</td>
+                    <td><span class="inactive">●</span> Inactive</td>
+                    <td class="actions">
+                        <i class="fa-solid fa-gear settings"></i>
+                        <i class="fa-solid fa-circle-xmark delete"></i>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        <p>Showing 5 out of 250 entries</p>
+
+        <div class="pagination">
+            <a href="#">Previous</a>
+            <a href="#">1</a>
+            <a href="#">2</a>
+            <a href="#" class="selected">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+            <a href="#">Next</a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
